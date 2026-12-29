@@ -97,7 +97,6 @@ Coordinate teams, run technical and educational events, and handle club communic
 <img height="165" src="https://github-readme-stats.shion.dev/api?username=datlavenkatareddy&theme=dark&hide_border=false&include_all_commits=true&count_private=false" alt="GitHub statistics" />
 <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=datlavenkatareddy&theme=dark&hide_border=false&layout=compact" alt="Most used languages" />
 
-<img height="165" src="https://streak-stats.demolab.com/?user=datlavenkatareddy&theme=dark&hide_border=false" alt="Contribution streak" />
 
 </div>
 
