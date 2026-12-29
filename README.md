@@ -115,16 +115,6 @@ Coordinate teams, run technical and educational events, and handle club communic
 
 ---
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/datlavenkatareddy/datlavenkatareddy/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/datlavenkatareddy/datlavenkatareddy/output/github-contribution-grid-snake.svg" alt="Contribution graph snake animation" />
-</picture>
-
-<img src="https://komarev.com/ghpvc/?username=datlavenkatareddy&style=flat-square&color=555555&label=Profile+views" alt="Profile views" />
-
-</div>
 
 <p align="center">
   <picture>
