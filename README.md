@@ -15,7 +15,7 @@ AI/ML and software engineering undergraduate · CBIT, Hyderabad
 
 ### About
 
-I'm a third-year **B.E. CSE (AI & ML)** student at Chaitanya Bharathi Institute of Technology (2024–2028, CGPA **9.22/10**). I like working out why a system behaves the way it does before trying to improve it.
+I'm a third-year **B.E. CSE (AI & ML)** student at Chaitanya Bharathi Institute of Technology (2024-2028, CGPA **9.22/10**). I like working out why a system behaves the way it does before trying to improve it.
 
 - **Exploring:** explainable ML, adaptive computation and applied AI research
 - **Building:** ML experiments and full-stack applications.
@@ -77,15 +77,15 @@ I'm a third-year **B.E. CSE (AI & ML)** student at Chaitanya Bharathi Institute 
 
 ### Leadership
 
-**General Secretary, Ramanujan Maths Club (RMC), CBIT** · June 2026 – Present<br>
+**General Secretary, Ramanujan Maths Club (RMC), CBIT** · June 2026-Present<br>
 Coordinate teams, run technical and educational events, and handle club communication and documentation. Previously **Content Coordinator**.
 
 ---
 
 ### Achievements
 
-- **1st Runner-Up**, National Level Ideathon 5.0 (Life Sciences & AI), for JIVA
 - **Presented JIVA** at CODS 2026 Startup Track, DAU Gandhinagar
+- **1st Runner-Up**, National Level Ideathon 5.0 (Life Sciences & AI), for JIVA
 - **Winner**, Paper Presentation Competition, RMC (2025)
 
 ---
